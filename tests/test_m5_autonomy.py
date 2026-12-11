@@ -62,6 +62,8 @@ def test_project_only_raises_z_preserves_xy_and_paths():
 def test_paper_keeps_the_upper_bound_and_relocation_framing():
     """论文必须同时保留上界数字与「权限上移」口径，不能退回「降级」叙事。"""
     p = os.path.join(ROOT, "docs", "PAPER-DRAFT.md")
+    if not os.path.exists(p):
+        pytest.skip("Internal Chinese draft archived outside public repository")
     with open(p, encoding="utf-8") as fh:
         t = fh.read()
     assert "## 0.2 自主性层级" in t

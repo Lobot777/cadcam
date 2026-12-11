@@ -1,0 +1,4828 @@
+{
+ "summary": {
+  "guard_mm": 0.5,
+  "n": 130,
+  "evaluated": 130,
+  "errors": 0,
+  "deep_parts": 0,
+  "gouge_points": 297,
+  "deep_points": 0,
+  "worst_mm": 0.429,
+  "dual_pass": 105,
+  "residual_mm3": 238926.5,
+  "seconds": 270.1
+ },
+ "guard_mm": 0.5,
+ "parts": [
+  {
+   "id": "0-0-0-0-10-23",
+   "coverage_pct": 97.539,
+   "ocl_oracle": {
+    "sampled_tool_centers": 90468,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 17604,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 72864,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1675,
+    "residual_volume_mm3": 1045.38,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 4725
+  },
+  {
+   "id": "0-0-0-0-14-23",
+   "coverage_pct": 90.414,
+   "ocl_oracle": {
+    "sampled_tool_centers": 48562,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 8851,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 39711,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0695,
+    "residual_volume_mm3": 402.27,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 4322
+  },
+  {
+   "id": "0-0-0-10-10-23",
+   "coverage_pct": 98.73,
+   "ocl_oracle": {
+    "sampled_tool_centers": 58280,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 9144,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 49136,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.4899,
+    "residual_volume_mm3": 3095.59,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 3343
+  },
+  {
+   "id": "0-0-0-10-11-23",
+   "coverage_pct": 92.852,
+   "ocl_oracle": {
+    "sampled_tool_centers": 86372,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 17716,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 68656,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1134,
+    "residual_volume_mm3": 673.62,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 5197
+  },
+  {
+   "id": "0-0-0-10-12-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 223208,
+    "gouge_points": 12,
+    "gouge_rate_pct": 0.005,
+    "shallow_le_0_5mm": 12,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.09,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 32528,
+      "violations": 12,
+      "deep": 0,
+      "worst_mm": 0.09
+     },
+     "1.50": {
+      "points": 190680,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1697,
+    "residual_volume_mm3": 1085.92,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 49225
+  },
+  {
+   "id": "0-0-0-10-19",
+   "coverage_pct": 96.953,
+   "ocl_oracle": {
+    "sampled_tool_centers": 236282,
+    "gouge_points": 10,
+    "gouge_rate_pct": 0.004,
+    "shallow_le_0_5mm": 10,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.067,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 44846,
+      "violations": 10,
+      "deep": 0,
+      "worst_mm": 0.067
+     },
+     "1.50": {
+      "points": 191436,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.2184,
+    "residual_volume_mm3": 1355.24,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 29466
+  },
+  {
+   "id": "0-0-0-12-14-23",
+   "coverage_pct": 91.664,
+   "ocl_oracle": {
+    "sampled_tool_centers": 75475,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 14019,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 61456,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.7057,
+    "residual_volume_mm3": 4139.75,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 8613
+  },
+  {
+   "id": "0-0-0-12-19",
+   "coverage_pct": 96.473,
+   "ocl_oracle": {
+    "sampled_tool_centers": 100881,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 16812,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 84069,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.3402,
+    "residual_volume_mm3": 2100.23,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 8302
+  },
+  {
+   "id": "0-0-0-14-14-23",
+   "coverage_pct": 97.254,
+   "ocl_oracle": {
+    "sampled_tool_centers": 117180,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 21896,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 95284,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.2951,
+    "residual_volume_mm3": 1836.95,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 6425
+  },
+  {
+   "id": "0-0-0-14-19",
+   "coverage_pct": 92.512,
+   "ocl_oracle": {
+    "sampled_tool_centers": 68418,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 12714,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 55704,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1201,
+    "residual_volume_mm3": 711.02,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 5733
+  },
+  {
+   "id": "0-0-0-2-10-23",
+   "coverage_pct": 86.848,
+   "ocl_oracle": {
+    "sampled_tool_centers": 67521,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 10651,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 56870,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0849,
+    "residual_volume_mm3": 471.66,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 6687
+  },
+  {
+   "id": "0-0-0-2-12-23",
+   "coverage_pct": 92.066,
+   "ocl_oracle": {
+    "sampled_tool_centers": 122967,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 23375,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 99592,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1186,
+    "residual_volume_mm3": 698.88,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 19549
+  },
+  {
+   "id": "0-0-0-2-13-23",
+   "coverage_pct": 83.004,
+   "ocl_oracle": {
+    "sampled_tool_centers": 101523,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 17666,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 83857,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0704,
+    "residual_volume_mm3": 374.14,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 16154
+  },
+  {
+   "id": "0-0-0-2-14-23",
+   "coverage_pct": 99.098,
+   "ocl_oracle": {
+    "sampled_tool_centers": 42138,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 6984,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 35154,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1158,
+    "residual_volume_mm3": 734.55,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 2085
+  },
+  {
+   "id": "0-0-0-3-12-23",
+   "coverage_pct": 84.23,
+   "ocl_oracle": {
+    "sampled_tool_centers": 145839,
+    "gouge_points": 12,
+    "gouge_rate_pct": 0.008,
+    "shallow_le_0_5mm": 12,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.429,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 24989,
+      "violations": 1,
+      "deep": 0,
+      "worst_mm": 0.189
+     },
+     "1.50": {
+      "points": 120850,
+      "violations": 11,
+      "deep": 0,
+      "worst_mm": 0.429
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.6034,
+    "residual_volume_mm3": 3252.98,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 23167
+  },
+  {
+   "id": "0-0-0-3-14-23",
+   "coverage_pct": 96.133,
+   "ocl_oracle": {
+    "sampled_tool_centers": 75061,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 13806,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 61255,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0865,
+    "residual_volume_mm3": 532.19,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 12615
+  },
+  {
+   "id": "0-0-0-3-19",
+   "coverage_pct": 91.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 72073,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 12797,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 59276,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1053,
+    "residual_volume_mm3": 613.1,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 6201
+  },
+  {
+   "id": "0-0-1-1-1-23",
+   "coverage_pct": 90.797,
+   "ocl_oracle": {
+    "sampled_tool_centers": 65090,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 12454,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 52636,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0873,
+    "residual_volume_mm3": 507.51,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 5637
+  },
+  {
+   "id": "0-0-1-10-10-23",
+   "coverage_pct": 95.777,
+   "ocl_oracle": {
+    "sampled_tool_centers": 78886,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 14766,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 64120,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.2288,
+    "residual_volume_mm3": 1402.55,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 5857
+  },
+  {
+   "id": "0-0-1-11-13-23",
+   "coverage_pct": 97.105,
+   "ocl_oracle": {
+    "sampled_tool_centers": 51672,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 9330,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 42342,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.2428,
+    "residual_volume_mm3": 1509.05,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 6413
+  },
+  {
+   "id": "0-0-1-12-14-23",
+   "coverage_pct": 99.012,
+   "ocl_oracle": {
+    "sampled_tool_centers": 62191,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 11663,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 50528,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1675,
+    "residual_volume_mm3": 1061.26,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 4016
+  },
+  {
+   "id": "0-0-1-12-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 57974,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 10534,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 47440,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0913,
+    "residual_volume_mm3": 584.4,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 11039
+  },
+  {
+   "id": "0-0-1-13-14-23",
+   "coverage_pct": 87.047,
+   "ocl_oracle": {
+    "sampled_tool_centers": 71322,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 13240,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 58082,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.081,
+    "residual_volume_mm3": 451.49,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 5973
+  },
+  {
+   "id": "0-0-1-19",
+   "coverage_pct": 98.73,
+   "ocl_oracle": {
+    "sampled_tool_centers": 184220,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 31104,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 153116,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.2885,
+    "residual_volume_mm3": 1823.16,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 6712
+  },
+  {
+   "id": "0-0-1-2-14-23",
+   "coverage_pct": 89.879,
+   "ocl_oracle": {
+    "sampled_tool_centers": 49365,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 9387,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 39978,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.3182,
+    "residual_volume_mm3": 1830.6,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 2951
+  },
+  {
+   "id": "0-0-1-2-2-23",
+   "coverage_pct": 83.422,
+   "ocl_oracle": {
+    "sampled_tool_centers": 138056,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 23592,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 114464,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1208,
+    "residual_volume_mm3": 644.88,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 21154
+  },
+  {
+   "id": "0-0-1-2-3-23",
+   "coverage_pct": 85.621,
+   "ocl_oracle": {
+    "sampled_tool_centers": 132904,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 23336,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 109568,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1169,
+    "residual_volume_mm3": 640.4,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 20962
+  },
+  {
+   "id": "0-0-1-3-12-23",
+   "coverage_pct": 97.41,
+   "ocl_oracle": {
+    "sampled_tool_centers": 37106,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 5784,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 31322,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0982,
+    "residual_volume_mm3": 611.99,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 2029
+  },
+  {
+   "id": "0-0-1-3-19",
+   "coverage_pct": 96.762,
+   "ocl_oracle": {
+    "sampled_tool_centers": 54292,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 9372,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 44920,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0783,
+    "residual_volume_mm3": 485.2,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 11786
+  },
+  {
+   "id": "0-0-10-10-10-23",
+   "coverage_pct": 95.957,
+   "ocl_oracle": {
+    "sampled_tool_centers": 102552,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 16524,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 86028,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.3509,
+    "residual_volume_mm3": 2155.0,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 7952
+  },
+  {
+   "id": "0-0-10-10-19",
+   "coverage_pct": 99.258,
+   "ocl_oracle": {
+    "sampled_tool_centers": 56311,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 9504,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 46807,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0633,
+    "residual_volume_mm3": 402.16,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 13514
+  },
+  {
+   "id": "0-0-10-13-19",
+   "coverage_pct": 98.523,
+   "ocl_oracle": {
+    "sampled_tool_centers": 31968,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 5400,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 26568,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.088,
+    "residual_volume_mm3": 554.87,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 1825
+  },
+  {
+   "id": "0-0-10-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 52333,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 9453,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 42880,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0871,
+    "residual_volume_mm3": 557.52,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 10211
+  },
+  {
+   "id": "0-0-11-11-11-23",
+   "coverage_pct": 98.062,
+   "ocl_oracle": {
+    "sampled_tool_centers": 72056,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 12823,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 59233,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1002,
+    "residual_volume_mm3": 628.56,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 13953
+  },
+  {
+   "id": "0-0-11-12-12-23",
+   "coverage_pct": 98.414,
+   "ocl_oracle": {
+    "sampled_tool_centers": 57970,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 10904,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 47066,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.7502,
+    "residual_volume_mm3": 4725.18,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 3145
+  },
+  {
+   "id": "0-0-11-14-14-23",
+   "coverage_pct": 94.41,
+   "ocl_oracle": {
+    "sampled_tool_centers": 211567,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 40043,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 171524,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.3998,
+    "residual_volume_mm3": 2415.95,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 9963
+  },
+  {
+   "id": "0-0-12-13-13-23",
+   "coverage_pct": 96.539,
+   "ocl_oracle": {
+    "sampled_tool_centers": 51576,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 8908,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 42668,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.8075,
+    "residual_volume_mm3": 4989.13,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 3915
+  },
+  {
+   "id": "0-0-12-14-19",
+   "coverage_pct": 94.199,
+   "ocl_oracle": {
+    "sampled_tool_centers": 94152,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 16512,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 77640,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.3201,
+    "residual_volume_mm3": 1929.87,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 6237
+  },
+  {
+   "id": "0-0-14-14-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 79566,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 16326,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 63240,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.6158,
+    "residual_volume_mm3": 3941.18,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 5893
+  },
+  {
+   "id": "0-0-2-10-10-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 75103,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 13639,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 61464,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1527,
+    "residual_volume_mm3": 976.97,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 14012
+  },
+  {
+   "id": "0-0-2-11-12-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 35834,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 6394,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 29440,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0634,
+    "residual_volume_mm3": 405.84,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 7313
+  },
+  {
+   "id": "0-0-2-11-19",
+   "coverage_pct": 99.18,
+   "ocl_oracle": {
+    "sampled_tool_centers": 85506,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 15978,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 69528,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1146,
+    "residual_volume_mm3": 727.17,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 14496
+  },
+  {
+   "id": "0-0-2-2-11-23",
+   "coverage_pct": 85.781,
+   "ocl_oracle": {
+    "sampled_tool_centers": 118939,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 21426,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 97513,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0918,
+    "residual_volume_mm3": 504.17,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 17668
+  },
+  {
+   "id": "0-0-2-2-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 43416,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 7128,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 36288,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1242,
+    "residual_volume_mm3": 795.19,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 1126
+  },
+  {
+   "id": "0-0-2-2-3-23",
+   "coverage_pct": 88.934,
+   "ocl_oracle": {
+    "sampled_tool_centers": 69668,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 11532,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 58136,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1039,
+    "residual_volume_mm3": 591.5,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 3488
+  },
+  {
+   "id": "0-0-2-3-13-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 45859,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 8419,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 37440,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1205,
+    "residual_volume_mm3": 771.37,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 7470
+  },
+  {
+   "id": "0-0-2-3-19",
+   "coverage_pct": 93.547,
+   "ocl_oracle": {
+    "sampled_tool_centers": 99829,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 17757,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 82072,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1109,
+    "residual_volume_mm3": 663.76,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 18083
+  },
+  {
+   "id": "0-0-3-10-10-23",
+   "coverage_pct": 96.797,
+   "ocl_oracle": {
+    "sampled_tool_centers": 57397,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 9165,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 48232,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.2795,
+    "residual_volume_mm3": 1731.54,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 4687
+  },
+  {
+   "id": "0-0-3-10-12-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 152490,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 25930,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 126560,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.6057,
+    "residual_volume_mm3": 3876.75,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 8349
+  },
+  {
+   "id": "0-0-3-11-11-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 57974,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 10534,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 47440,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0921,
+    "residual_volume_mm3": 589.2,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 11039
+  },
+  {
+   "id": "0-0-3-11-14-23",
+   "coverage_pct": 95.82,
+   "ocl_oracle": {
+    "sampled_tool_centers": 33366,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 6110,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 27256,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.3406,
+    "residual_volume_mm3": 2088.71,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 2865
+  },
+  {
+   "id": "0-0-3-11-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 52184,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 8784,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 43400,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1613,
+    "residual_volume_mm3": 1032.14,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 10540
+  },
+  {
+   "id": "0-0-3-12-13-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 85696,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 15340,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 70356,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.2644,
+    "residual_volume_mm3": 1691.94,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 14578
+  },
+  {
+   "id": "0-0-3-12-14-23",
+   "coverage_pct": 97.398,
+   "ocl_oracle": {
+    "sampled_tool_centers": 29932,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 5698,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 24234,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.2661,
+    "residual_volume_mm3": 1658.46,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 1782
+  },
+  {
+   "id": "0-0-3-12-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 85895,
+    "gouge_points": 6,
+    "gouge_rate_pct": 0.007,
+    "shallow_le_0_5mm": 6,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.079,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 14773,
+      "violations": 6,
+      "deep": 0,
+      "worst_mm": 0.079
+     },
+     "1.50": {
+      "points": 71122,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1456,
+    "residual_volume_mm3": 931.93,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 12648
+  },
+  {
+   "id": "0-0-3-3-11-23",
+   "coverage_pct": 97.383,
+   "ocl_oracle": {
+    "sampled_tool_centers": 72171,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 11520,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 60651,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1584,
+    "residual_volume_mm3": 987.02,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 3702
+  },
+  {
+   "id": "0-0-3-3-12-23",
+   "coverage_pct": 94.195,
+   "ocl_oracle": {
+    "sampled_tool_centers": 45277,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 7952,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 37325,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0515,
+    "residual_volume_mm3": 310.68,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 8361
+  },
+  {
+   "id": "0-0-3-3-13-23",
+   "coverage_pct": 77.465,
+   "ocl_oracle": {
+    "sampled_tool_centers": 195879,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 35710,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 160169,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1249,
+    "residual_volume_mm3": 619.16,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 22423
+  },
+  {
+   "id": "0-0-3-3-19",
+   "coverage_pct": 98.184,
+   "ocl_oracle": {
+    "sampled_tool_centers": 38591,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 7033,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 31558,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0574,
+    "residual_volume_mm3": 360.75,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 7536
+  },
+  {
+   "id": "0-1-1-1-11-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 60949,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 11109,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 49840,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0947,
+    "residual_volume_mm3": 605.84,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 11453
+  },
+  {
+   "id": "0-1-1-1-3-23",
+   "coverage_pct": 96.121,
+   "ocl_oracle": {
+    "sampled_tool_centers": 95180,
+    "gouge_points": 60,
+    "gouge_rate_pct": 0.063,
+    "shallow_le_0_5mm": 60,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.429,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 16262,
+      "violations": 26,
+      "deep": 0,
+      "worst_mm": 0.429
+     },
+     "1.50": {
+      "points": 78918,
+      "violations": 34,
+      "deep": 0,
+      "worst_mm": 0.348
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1148,
+    "residual_volume_mm3": 706.12,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 17030
+  },
+  {
+   "id": "0-1-1-10-12-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 42930,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 8586,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 34344,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1089,
+    "residual_volume_mm3": 696.94,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 1116
+  },
+  {
+   "id": "0-1-1-11-12-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 30308,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 5428,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 24880,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0562,
+    "residual_volume_mm3": 359.44,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 6071
+  },
+  {
+   "id": "0-1-1-11-13-23",
+   "coverage_pct": 98.719,
+   "ocl_oracle": {
+    "sampled_tool_centers": 61745,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 10745,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 51000,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1845,
+    "residual_volume_mm3": 1165.39,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 11823
+  },
+  {
+   "id": "0-1-1-13-14-23",
+   "coverage_pct": 94.77,
+   "ocl_oracle": {
+    "sampled_tool_centers": 56392,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 9422,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 46970,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1232,
+    "residual_volume_mm3": 747.43,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 10272
+  },
+  {
+   "id": "0-1-1-14-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 45360,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 9072,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 36288,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1144,
+    "residual_volume_mm3": 731.9,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 1178
+  },
+  {
+   "id": "0-1-1-2-10-23",
+   "coverage_pct": 98.73,
+   "ocl_oracle": {
+    "sampled_tool_centers": 64009,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 11109,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 52900,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0955,
+    "residual_volume_mm3": 603.28,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 12415
+  },
+  {
+   "id": "0-1-1-2-12-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 92359,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 17319,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 75040,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.122,
+    "residual_volume_mm3": 780.56,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 15179
+  },
+  {
+   "id": "0-1-1-2-13-23",
+   "coverage_pct": 95.957,
+   "ocl_oracle": {
+    "sampled_tool_centers": 59968,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 9996,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 49972,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1785,
+    "residual_volume_mm3": 1096.01,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 11597
+  },
+  {
+   "id": "0-1-1-2-3-23",
+   "coverage_pct": 93.676,
+   "ocl_oracle": {
+    "sampled_tool_centers": 104482,
+    "gouge_points": 12,
+    "gouge_rate_pct": 0.011,
+    "shallow_le_0_5mm": 12,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.365,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 16918,
+      "violations": 2,
+      "deep": 0,
+      "worst_mm": 0.103
+     },
+     "1.50": {
+      "points": 87564,
+      "violations": 10,
+      "deep": 0,
+      "worst_mm": 0.365
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1215,
+    "residual_volume_mm3": 728.32,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 19294
+  },
+  {
+   "id": "0-1-1-3-11-23",
+   "coverage_pct": 96.109,
+   "ocl_oracle": {
+    "sampled_tool_centers": 48642,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 7248,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 41394,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1191,
+    "residual_volume_mm3": 732.31,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 3309
+  },
+  {
+   "id": "0-1-10-10-12-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 27593,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 5409,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 22184,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.3309,
+    "residual_volume_mm3": 2117.65,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 1401
+  },
+  {
+   "id": "0-1-10-10-13-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 26906,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 4706,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 22200,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.4928,
+    "residual_volume_mm3": 3154.15,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 1861
+  },
+  {
+   "id": "0-1-10-11-11-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 57852,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 8577,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 49275,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.3091,
+    "residual_volume_mm3": 1978.09,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 4073
+  },
+  {
+   "id": "0-1-10-12-14-23",
+   "coverage_pct": 92.289,
+   "ocl_oracle": {
+    "sampled_tool_centers": 35604,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 7104,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 28500,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.2224,
+    "residual_volume_mm3": 1313.7,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 2909
+  },
+  {
+   "id": "0-1-10-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 33889,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 6049,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 27840,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0609,
+    "residual_volume_mm3": 389.84,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 6899
+  },
+  {
+   "id": "0-1-11-13-14-23",
+   "coverage_pct": 98.738,
+   "ocl_oracle": {
+    "sampled_tool_centers": 31714,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 6289,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 25425,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1948,
+    "residual_volume_mm3": 1231.12,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 2733
+  },
+  {
+   "id": "0-1-12-12-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 64308,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 11556,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 52752,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1795,
+    "residual_volume_mm3": 1148.55,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 5589
+  },
+  {
+   "id": "0-1-12-13-13-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 44999,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 8326,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 36673,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.6974,
+    "residual_volume_mm3": 4463.23,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 2652
+  },
+  {
+   "id": "0-1-12-13-19",
+   "coverage_pct": 97.863,
+   "ocl_oracle": {
+    "sampled_tool_centers": 141200,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 25946,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 115254,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 1.0624,
+    "residual_volume_mm3": 6654.36,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 10815
+  },
+  {
+   "id": "0-1-12-14-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 28108,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 5590,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 22518,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.2975,
+    "residual_volume_mm3": 1904.19,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 1313
+  },
+  {
+   "id": "0-1-14-14-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 59142,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 11764,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 47378,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.3684,
+    "residual_volume_mm3": 2357.72,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 3447
+  },
+  {
+   "id": "0-1-2-12-12-23",
+   "coverage_pct": 98.738,
+   "ocl_oracle": {
+    "sampled_tool_centers": 56230,
+    "gouge_points": 4,
+    "gouge_rate_pct": 0.007,
+    "shallow_le_0_5mm": 4,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.142,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 9947,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 46283,
+      "violations": 4,
+      "deep": 0,
+      "worst_mm": 0.142
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.2746,
+    "residual_volume_mm3": 1735.58,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 3995
+  },
+  {
+   "id": "0-1-2-12-13-23",
+   "coverage_pct": 98.773,
+   "ocl_oracle": {
+    "sampled_tool_centers": 80832,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 13284,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 67548,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1984,
+    "residual_volume_mm3": 1254.14,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 6215
+  },
+  {
+   "id": "0-1-2-14-14-23",
+   "coverage_pct": 93.445,
+   "ocl_oracle": {
+    "sampled_tool_centers": 69279,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 12609,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 56670,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.7513,
+    "residual_volume_mm3": 4492.87,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 4642
+  },
+  {
+   "id": "0-1-2-2-13-23",
+   "coverage_pct": 95.176,
+   "ocl_oracle": {
+    "sampled_tool_centers": 42289,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 6879,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 35410,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0606,
+    "residual_volume_mm3": 369.36,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 8708
+  },
+  {
+   "id": "0-1-2-2-3-23",
+   "coverage_pct": 96.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 104100,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 19776,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 84324,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1809,
+    "residual_volume_mm3": 1111.57,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 4797
+  },
+  {
+   "id": "0-1-2-3-10-23",
+   "coverage_pct": 97.398,
+   "ocl_oracle": {
+    "sampled_tool_centers": 40164,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 7364,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 32800,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0953,
+    "residual_volume_mm3": 593.83,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 2105
+  },
+  {
+   "id": "0-1-3-12-14-23",
+   "coverage_pct": 89.906,
+   "ocl_oracle": {
+    "sampled_tool_centers": 61330,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 11123,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 50207,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.5084,
+    "residual_volume_mm3": 2925.43,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 5915
+  },
+  {
+   "id": "0-1-3-14-14-23",
+   "coverage_pct": 96.348,
+   "ocl_oracle": {
+    "sampled_tool_centers": 127300,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 22560,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 104740,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1994,
+    "residual_volume_mm3": 1229.52,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 20230
+  },
+  {
+   "id": "0-1-3-3-12-23",
+   "coverage_pct": 98.699,
+   "ocl_oracle": {
+    "sampled_tool_centers": 68322,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 13122,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 55200,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1457,
+    "residual_volume_mm3": 920.3,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 2798
+  },
+  {
+   "id": "0-1-3-3-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 49667,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 8947,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 40720,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0825,
+    "residual_volume_mm3": 528.08,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 9797
+  },
+  {
+   "id": "0-10-10-12-13-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 30950,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 6074,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 24876,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.272,
+    "residual_volume_mm3": 1740.49,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 2725
+  },
+  {
+   "id": "0-10-10-14-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 47790,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 9558,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 38232,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1213,
+    "residual_volume_mm3": 776.14,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 1240
+  },
+  {
+   "id": "0-10-11-11-12-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 79038,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 13285,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 65753,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 1.4367,
+    "residual_volume_mm3": 9195.16,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 8463
+  },
+  {
+   "id": "0-10-11-12-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 34344,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 6804,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 27540,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.091,
+    "residual_volume_mm3": 582.31,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 896
+  },
+  {
+   "id": "0-10-11-13-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 24684,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 4680,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 20004,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.3803,
+    "residual_volume_mm3": 2433.95,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 1653
+  },
+  {
+   "id": "0-10-12-12-12-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 52440,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 8876,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 43564,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.8444,
+    "residual_volume_mm3": 5404.04,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 4843
+  },
+  {
+   "id": "0-10-12-12-13-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 45232,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 8298,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 36934,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.7048,
+    "residual_volume_mm3": 4510.83,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 3485
+  },
+  {
+   "id": "0-10-12-13-14-23",
+   "coverage_pct": 93.316,
+   "ocl_oracle": {
+    "sampled_tool_centers": 37064,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 7374,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 29690,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.3111,
+    "residual_volume_mm3": 1858.14,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 2877
+  },
+  {
+   "id": "0-10-12-13-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 70492,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 12972,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 57520,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1055,
+    "residual_volume_mm3": 674.96,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 12695
+  },
+  {
+   "id": "0-10-14-14-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 69559,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 14634,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 54925,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.3123,
+    "residual_volume_mm3": 1998.94,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 2281
+  },
+  {
+   "id": "0-10-14-14-19",
+   "coverage_pct": 97.539,
+   "ocl_oracle": {
+    "sampled_tool_centers": 57088,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 10744,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 46344,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.7162,
+    "residual_volume_mm3": 4470.99,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 4587
+  },
+  {
+   "id": "0-11-11-12-13-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 83229,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 13449,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 69780,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.48,
+    "residual_volume_mm3": 3071.75,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 5409
+  },
+  {
+   "id": "0-11-11-12-14-23",
+   "coverage_pct": 97.938,
+   "ocl_oracle": {
+    "sampled_tool_centers": 46341,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 8449,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 37892,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.5217,
+    "residual_volume_mm3": 3269.97,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 4450
+  },
+  {
+   "id": "0-12-13-13-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 56538,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 9558,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 46980,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1451,
+    "residual_volume_mm3": 928.94,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 1460
+  },
+  {
+   "id": "0-12-14-14-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 68690,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 13530,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 55160,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.7077,
+    "residual_volume_mm3": 4529.48,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 3781
+  },
+  {
+   "id": "0-2-11-14-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 84435,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 15957,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 68478,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.397,
+    "residual_volume_mm3": 2541.06,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 3373
+  },
+  {
+   "id": "0-2-12-12-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 97996,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 17265,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 80731,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.2745,
+    "residual_volume_mm3": 1757.1,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 15926
+  },
+  {
+   "id": "0-2-12-14-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 90002,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 16072,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 73930,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.3867,
+    "residual_volume_mm3": 2474.77,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 5161
+  },
+  {
+   "id": "0-2-2-10-13-23",
+   "coverage_pct": 89.375,
+   "ocl_oracle": {
+    "sampled_tool_centers": 52246,
+    "gouge_points": 76,
+    "gouge_rate_pct": 0.145,
+    "shallow_le_0_5mm": 76,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.25,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 7840,
+      "violations": 33,
+      "deep": 0,
+      "worst_mm": 0.25
+     },
+     "1.50": {
+      "points": 44406,
+      "violations": 43,
+      "deep": 0,
+      "worst_mm": 0.25
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0594,
+    "residual_volume_mm3": 340.03,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 8672
+  },
+  {
+   "id": "0-2-2-11-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 29484,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 4860,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 24624,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0884,
+    "residual_volume_mm3": 565.99,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 768
+  },
+  {
+   "id": "0-2-2-3-11-23",
+   "coverage_pct": 82.465,
+   "ocl_oracle": {
+    "sampled_tool_centers": 77414,
+    "gouge_points": 105,
+    "gouge_rate_pct": 0.136,
+    "shallow_le_0_5mm": 105,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.306,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 12873,
+      "violations": 40,
+      "deep": 0,
+      "worst_mm": 0.306
+     },
+     "1.50": {
+      "points": 64541,
+      "violations": 65,
+      "deep": 0,
+      "worst_mm": 0.306
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0723,
+    "residual_volume_mm3": 381.52,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 10176
+  },
+  {
+   "id": "0-2-2-3-12-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 36288,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 7128,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 29160,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0944,
+    "residual_volume_mm3": 604.15,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 946
+  },
+  {
+   "id": "0-2-3-11-19",
+   "coverage_pct": 96.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 71894,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 12274,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 59620,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.095,
+    "residual_volume_mm3": 583.76,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 13020
+  },
+  {
+   "id": "0-3-10-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 71739,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 8184,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 63555,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.1173,
+    "residual_volume_mm3": 750.7,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 2200
+  },
+  {
+   "id": "0-3-12-12-12-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 36288,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 7128,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 29160,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0958,
+    "residual_volume_mm3": 613.43,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 946
+  },
+  {
+   "id": "0-3-3-10-11-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 29484,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 4860,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 24624,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.0879,
+    "residual_volume_mm3": 562.79,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 768
+  },
+  {
+   "id": "1-11-11-12-12-23",
+   "coverage_pct": 97.91,
+   "ocl_oracle": {
+    "sampled_tool_centers": 35232,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 5695,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 29537,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.7415,
+    "residual_volume_mm3": 4646.38,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 3951
+  },
+  {
+   "id": "1-12-13-14-19",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 60862,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 11555,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 49307,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.8848,
+    "residual_volume_mm3": 5662.5,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 2847
+  },
+  {
+   "id": "1-14-14-14-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 79905,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 16529,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 63376,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.5384,
+    "residual_volume_mm3": 3445.95,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 3491
+  },
+  {
+   "id": "1-3-11-12-12-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 29218,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 5345,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 23873,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.434,
+    "residual_volume_mm3": 2777.43,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 1719
+  },
+  {
+   "id": "10-10-10-11-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 59198,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 9562,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 49636,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 1.017,
+    "residual_volume_mm3": 6508.76,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 5203
+  },
+  {
+   "id": "10-10-10-14-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 78090,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 14344,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 63746,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.7147,
+    "residual_volume_mm3": 4574.3,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 3563
+  },
+  {
+   "id": "10-10-11-11-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 35134,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 6331,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 28803,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.6374,
+    "residual_volume_mm3": 4079.61,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 2611
+  },
+  {
+   "id": "10-10-11-12-12-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 30340,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 5186,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 25154,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.4814,
+    "residual_volume_mm3": 3081.27,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 2459
+  },
+  {
+   "id": "10-10-11-13-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 29781,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 5241,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 24540,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.6263,
+    "residual_volume_mm3": 4008.46,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 2519
+  },
+  {
+   "id": "10-10-12-12-12-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 38541,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 6671,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 31870,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.72,
+    "residual_volume_mm3": 4608.09,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 3311
+  },
+  {
+   "id": "12-14-14-14-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 110696,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 21688,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 89008,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 1.0365,
+    "residual_volume_mm3": 6633.56,
+    "whitelist_ok": true,
+    "dual_line_pass": false
+   },
+   "gcode_lines": 7777
+  },
+  {
+   "id": "3-10-10-12-14-23",
+   "coverage_pct": 100.0,
+   "ocl_oracle": {
+    "sampled_tool_centers": 44308,
+    "gouge_points": 0,
+    "gouge_rate_pct": 0.0,
+    "shallow_le_0_5mm": 0,
+    "deep_gt_0_5mm": 0,
+    "deep_on_uncovered_columns": 0,
+    "worst_gouge_depth_mm": 0.0,
+    "by_tool_d_mm": {
+     "6.00": {
+      "points": 8220,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     },
+     "1.50": {
+      "points": 36088,
+      "violations": 0,
+      "deep": 0,
+      "worst_mm": 0.0
+     }
+    },
+    "touch_eps_mm": 0.02,
+    "sample_step_mm": 0.5
+   },
+   "our_dexel": {
+    "max_gouge_depth_mm": 0.0,
+    "mean_deviation_mm": 0.4941,
+    "residual_volume_mm3": 3162.37,
+    "whitelist_ok": true,
+    "dual_line_pass": true
+   },
+   "gcode_lines": 4077
+  }
+ ]
+}

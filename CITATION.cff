@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, CAD-to-CAM verification testbed, or dataset, please cite it as below."
+type: software
+title: "Representation-bounded acceptance for LLM-generated NC programs: Exposing shared-discretisation blind spots and deriving the one-cell safety margin"
+authors:
+  - family-names: Chen
+    given-names: Weiqiang
+    affiliation: "Shenyang Institute of Computing Technology, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+  - family-names: Chen
+    given-names: Meng
+    orcid: "https://orcid.org/0009-0006-7355-7485"
+    affiliation: "Shenyang Institute of Computing Technology, Chinese Academy of Sciences; University of Chinese Academy of Sciences; Shenyang CASNC Technology Co., Ltd."
+  - family-names: Qiao
+    given-names: Yusong
+    affiliation: "Shenyang Institute of Computing Technology, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+  - family-names: Li
+    given-names: Purui
+    affiliation: "Shenyang Institute of Computing Technology, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+  - family-names: Chen
+    given-names: Wenhao
+    affiliation: "Shenyang Institute of Computing Technology, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+repository-code: "https://github.com/Lobot777/cadcam"
+doi: "10.5281/zenodo.24361565"
+license: MIT
+keywords:
+  - engineering-informatics
+  - large-language-models
+  - nc-program-verification
+  - cad-to-cam
+  - model-context-protocol
+  - discrete-geometry

@@ -273,6 +273,7 @@ def test_human_pack_trivial_color_baseline_is_documented():
                         os.path.join(base, "key.json"))
     if not (os.path.exists(samples_p) and os.path.exists(key_p)):
         pytest.skip("v2 题目包未生成")
+    pytest.importorskip("PIL")
     import sys
     sys.path.insert(0, os.path.join(ROOT, "scripts"))
     import m3_human_baseline as hb
